@@ -212,6 +212,12 @@ Open the local frontend URL displayed in your terminal.
 The primary objective of CiteGuard AI is to make research verification more accessible, efficient, and evidence-oriented by combining Large Language Models with Retrieval-Augmented Generation.
 
 
+## 📸 Screenshots
+
+![Home Page](Screenshot%202026-12-31%20095229.png)
+![Chat Answer](Screenshot%202026-12-31%20100320.png)
+
+
 [GitHub](https://github.com/Madhulika49-00)
 
 ---
